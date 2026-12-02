@@ -11,7 +11,7 @@ Summary: Python remapping tools for climate and earth system models.
 
 Development: https://github.com/MPAS-Dev/pyremap
 
-Documentation: https://pyremap.readthedocs.io/en/latest/
+Documentation: https://mpas-dev.github.io/pyremap/
 
 Current build status
 ====================
