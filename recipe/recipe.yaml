@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: pyremap
-  version: "2.6.0"
+  version: "2.7.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://github.com/MPAS-Dev/${{ name }}/archive/${{ version }}.tar.gz
-  sha256: d0bee4ef896ac2c5aafb97c3c4f94727e197eb71cab96689b29c2fe9f1408b35
+  sha256: 31f6bf6c2e07e02d9646693bec3973d28180a3096330a8dfde787464dd61113c
 
 build:
   number: 0
@@ -57,7 +57,7 @@ about:
   summary: Python remapping tools for climate and earth system models.
   homepage: https://github.com/MPAS-Dev/pyremap
   repository: https://github.com/MPAS-Dev/pyremap
-  documentation: https://pyremap.readthedocs.io/en/latest/
+  documentation: https://mpas-dev.github.io/pyremap/
 
 extra:
   recipe-maintainers:
